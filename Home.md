@@ -1,4 +1,3 @@
-RDW Demo
 
 * Setup
 * Use
