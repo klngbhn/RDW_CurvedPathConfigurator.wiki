@@ -78,8 +78,8 @@ To create a virtual path layout follow these steps:
 
 * Then, you can create the virtual environment around this path layout: trails, hallways, forests, houses, etc
 * When you are done with that, it's time to try!
-* * Hit play
-* * Position yourself at the start joint (in the real world)
-* * Put on the Head-Mounted Display
-* * Hit 'space' or 'trigger' when you're ready
-* * Start walking around!
+ * Hit play
+ * Position yourself at the start joint (in the real world)
+ * Put on the Head-Mounted Display
+ * Hit 'space' or 'trigger' when you're ready
+ * Start walking around!
