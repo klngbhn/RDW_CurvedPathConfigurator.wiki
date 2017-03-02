@@ -7,9 +7,23 @@ The basic blablabla
 If you are interested in this, you can checkout our research paper: 
 
 [Bending the Curve: Sensitivity to Bending of Curved Paths and Application in Room-Scale VR](https://basilic.informatik.uni-hamburg.de/Publications/2017/LLBS17/)
-Eike Langbehn, Paul Lubos, Gerd Bruder, Frank Steinicke
+Eike Langbehn, Paul Lubos, Gerd Bruder, Frank Steinicke.
 IEEE Transactions on Visualization and Computer Graphics (TVCG), Special Issue on IEEE Virtual Reality (VR), page (accepted) - 2017
 
+# Terms
+
+There are a few terms you should understand while using the tool:
+
+## Jointpoint
+
+## Curve
+
+ * A curve is the (real world) connection between two jointpoints.
+ * There are only six curves in total.
+
+## Intersection
+
+## Path
 
 # Setup
 
