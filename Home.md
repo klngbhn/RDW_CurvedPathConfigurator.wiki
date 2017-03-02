@@ -14,4 +14,6 @@ To setup the tool correctly follow these steps:
 ![Camera in hierarchy](http://eikelangbehn.eu/rdw/hierarchy.png)
 
 That's it. 
-* [Use](https://github.com/klngbhn/RDW_Demo/wiki/Use)
+
+# Usage
+
