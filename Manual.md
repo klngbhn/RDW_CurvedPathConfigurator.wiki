@@ -62,7 +62,9 @@ To create a virtual path layout follow these steps:
 * Open the Path Generator Window (Window -> Path Generator)
 * This will automatically create a data asset in Assets/Resources/data.asset to which the virtual path layout will be stored
 * The path Generator Window itself should look like this:
-[image]
+
+![Camera in hierarchy](http://eikelangbehn.eu/rdw/pathgenerator.jpg)
+
 * Mark the checkbox "Generate jointpoints automatically according to tracking space"
 * Set the side length to the side length of your tracking space, e.g. 4m
 * Click "Create curves"
