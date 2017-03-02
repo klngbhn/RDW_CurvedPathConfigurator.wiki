@@ -75,3 +75,11 @@ To create a virtual path layout follow these steps:
 * After creating a few paths, your scene view might look like this:
 
 ![Camera in hierarchy](http://eikelangbehn.eu/rdw/pathsscene.png)
+
+* Then, you can create the virtual environment around this path layout: trails, hallways, forests, houses, etc
+* When you are done with that, it's time to try!
+** Hit play
+** Position yourself at the start joint (in the real world)
+** Put on the Head-Mounted Display
+** Hit 'space' or 'trigger' when you're ready
+** Start walking around!
