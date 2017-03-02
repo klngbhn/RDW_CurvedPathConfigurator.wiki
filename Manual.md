@@ -2,13 +2,25 @@ This is a small tool that helps you to create virtual path layouts for curve-bas
 
 # Introduction
 
-The basic blablabla
+Redirected walking promises to allow near-natural walking in an infinitely large virtual environment by subtle manipulations of the virtual camera. With this tool, you are able to create a path layout for building a virtual environment that is much larger than the available physical tracking space.
 
-If you are interested in this, you can checkout our research paper: 
+This video might give you a first impression of this idea:
+
+[video currently not available]
+
+If you are interested in more details, you can checkout our research paper: 
 
 [Bending the Curve: Sensitivity to Bending of Curved Paths and Application in Room-Scale VR](https://basilic.informatik.uni-hamburg.de/Publications/2017/LLBS17/)
 Eike Langbehn, Paul Lubos, Gerd Bruder, Frank Steinicke.
 IEEE Transactions on Visualization and Computer Graphics (TVCG), Special Issue on IEEE Virtual Reality (VR), page (accepted) - 2017
+
+# Requirements
+
+To use this tool you need the following things:
+
+* A HTC Vive
+* A tracking space of at least 3m x 3m size
+* The Unity3D game engine (is available for free)
 
 # Terms
 
