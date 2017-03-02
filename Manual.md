@@ -1,4 +1,4 @@
-This is a small tool that helps you to create virtual path layouts for curve-based redirected walking in virtual reality inside the unity3d editor. It is created by Eike Langbehn from the human-computer interaction group of Hamburg University and published under the MIT license.
+This is a small tool that helps you to create virtual path layouts for curve-based redirected walking in virtual reality inside the unity3d editor. It is created by [Eike Langbehn](https://www.inf.uni-hamburg.de/en/inst/ab/hci/people/langbehn.html) from the [human-computer interaction](http://hci.informatik.uni-hamburg.de/) group of Hamburg University and published under the MIT license.
 
 # Introduction
 
