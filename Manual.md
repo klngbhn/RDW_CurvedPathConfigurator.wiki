@@ -12,9 +12,18 @@ IEEE Transactions on Visualization and Computer Graphics (TVCG), Special Issue o
 
 # Terms
 
-There are a few terms you should understand while using the tool:
+There are a few terms you should understand while using the tool. This picture shows jointpoints and curves:
+
+![Camera in hierarchy](http://eikelangbehn.eu/rdw/curvesscene.png)
+
+And this one shows additionally intersections and paths:
+
+![Camera in hierarchy](http://eikelangbehn.eu/rdw/pathsscene.png)
 
 ## Jointpoint
+
+ * A jointpoint is the (real world) crossing of several curves.
+ * There are only three jointpoints in total.
 
 ## Curve
 
@@ -23,7 +32,13 @@ There are a few terms you should understand while using the tool:
 
 ## Intersection
 
+ * An intersection is the (virtual world) crossing of several paths.
+ * Each intersection has one jointpoint as a real world counterpart.
+
 ## Path
+
+ * A path is the (virtual world) connection between two intersections.
+ * Each path has one curve as a real world counterpart.
 
 # Setup
 
@@ -52,8 +67,11 @@ To create a virtual path layout follow these steps:
 * Set the side length to the side length of your tracking space, e.g. 4m
 * Click "Create curves"
 * Now the scene view should look like this:
-[image]
+
+![Camera in hierarchy](http://eikelangbehn.eu/rdw/curvesscene.png)
+
 * Then, you can choose a start joint, e.g. "A"
 * Finally, you can create virtual paths by choosing a start intersection, a corresponding curve, and a gain
 * After creating a few paths, your scene view might look like this:
-[image]
+
+![Camera in hierarchy](http://eikelangbehn.eu/rdw/pathsscene.png)
