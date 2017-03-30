@@ -6,7 +6,7 @@ Redirected walking promises to allow near-natural walking in an infinitely large
 
 This video might give you a first impression of this idea:
 
-[video currently not available]
+https://www.youtube.com/embed/oUBKxS2gdbc
 
 If you are interested in more details, you can checkout our research paper: 
 
